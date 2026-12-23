@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joehardysr.github.io/sitemap.xml
