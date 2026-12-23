@@ -3,24 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Primary Title & Description for Search Engines & AI Crawlers -->
-  <title>Joseph Hardy — Melodic Sequences, Scales, Modes &amp; Harmony</title>
-  <meta name="description" content="Official catalog of author and musician Joseph Hardy. Combinatorial reference manuals on melodic sequences, scales, modes, harmony, chord-tone targeting, and chord-scales featuring 184 diatonic and chromatic exercises in treble and bass clefs.">
+  <title>Melodic Sequences Series — Joseph Hardy</title>
+  <meta name="description" content="Official catalog of author and musician Joseph Hardy. Combinatorial reference manuals on melodic sequences, scales, modes, harmony, chord-scales, scale formulas, and interval vectors, featuring Melodic Sequences (Volume 1): The Major Scale (184 diatonic and chromatic exercises across Sections 1-14 and 15-20 in treble and bass clefs).">
   <meta name="author" content="Joseph Hardy">
-  <meta name="keywords" content="Joseph Hardy, Melodic Sequences, Scales, Modes, Harmony, Chord-Scales, Music Theory, Ear Training, Solfège, Improvisation, Interval Vectors, Mirror Inversion, Chord Tones">
-
-  <!-- Canonical Tag: Tells search engines this root page is its own distinct hub -->
+  <meta name="keywords" content="Joseph Hardy, Melodic Sequences, Scales, Modes, Harmony, Chord-Scales, Scale Formulas, Interval Vectors, Music Theory, Ear Training, Solfege, Improvisation, Computer Science">
   <link rel="canonical" href="https://github.io">
-
-  <!-- Open Graph / Social Preview Metadata -->
-  <meta property="og:title" content="Joseph Hardy — Melodic Sequences, Scales, Modes &amp; Harmony">
-  <meta property="og:description" content="Systematic reference manuals on melodic construction, scales, modes, harmony, and chromatic chord-tone approaches in treble and bass clefs.">
+  <meta property="og:title" content="Melodic Sequences Series — Joseph Hardy">
+  <meta property="og:description" content="Systematic reference manuals on melodic sequences, scales, modes, harmony, and chord-scales for vocalists and instrumentalists.">
   <meta property="og:url" content="https://github.io">
   <meta property="og:image" content="https://github.io">
   <meta property="og:type" content="website">
-
-  <!-- Structured Data (JSON-LD) for AI & Search Engine Knowledge Graphs -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -29,7 +21,7 @@
         "@type": "WebSite",
         "@id": "https://github.io",
         "url": "https://github.io",
-        "name": "Joseph Hardy — Music Theory & Pedagogy",
+        "name": "Joseph Hardy — Melodic Sequences & Music Theory",
         "publisher": { "@id": "https://github.io" }
       },
       {
@@ -43,8 +35,10 @@
           "Scales and Modes",
           "Harmony",
           "Chord-Scales",
+          "Scale Formulas",
+          "Interval Vectors",
           "Ear Training",
-          "Solfège",
+          "Solfege",
           "Improvisation"
         ],
         "description": "Musician and author applying philosophical and mathematical rigor to music pedagogy, specializing in exhaustive combinatorial reference manuals on melodic sequences, scales, modes, and harmony."
@@ -55,7 +49,7 @@
         "name": "Melodic Sequences",
         "author": { "@id": "https://github.io" },
         "genre": "Music Theory & Pedagogy",
-        "description": "A systematic, instrument-agnostic series mapping every viable two-, three-, and four-note melodic cell and chromatic chord-tone approach across scales, paired with mirror inversions, scale degrees, and solfège."
+        "description": "A systematic, instrument-agnostic series mapping viable two-, three-, and four-note melodic cells and chromatic chord-tone approaches across scales, paired with mirror inversions, scale degrees, and solfege."
       },
       {
         "@type": "Book",
@@ -66,13 +60,7 @@
         "url": "https://github.io",
         "image": "https://github.io",
         "inLanguage": "en",
-        "description": "An exhaustive reference manual containing 184 diatonic and chromatic melodic sequences in treble and bass clefs with scale degrees, solfège, and chord-tone targeting.",
-        "about": [
-          "Elemental building blocks of melodic construction",
-          "Chord-tone targeting (Root, 3rd, 5th, 7th)",
-          "Diatonic interval combinations and mirror inversions",
-          "Ear training for vocalists and instrumentalists"
-        ],
+        "description": "Reference manual containing 184 exercises for the Major (Ionian) scale (formula 1-2-3-4-5-6-7, step pattern W-W-H-W-W-W-H, interval vector <254361>): Sections 1-14 cover diatonic sequences and Sections 15-20 cover chromatic sequences emphasizing chord-tones (roots, thirds, fifths, and sevenths) in treble and bass clefs.",
         "workExample": [
           {
             "@type": "Book",
@@ -94,13 +82,12 @@
     ]
   }
   </script>
-
   <style>
     :root {
       --bg: #f8f9fa;
       --card-bg: #ffffff;
       --text: #1f2937;
-      --muted: #6b7280;
+      --muted: #4b5563;
       --accent: #1d4ed8;
       --accent-hover: #1e40af;
       --border: #e5e7eb;
@@ -115,130 +102,131 @@
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.6;
-      padding: 2rem 1rem;
+      padding: 2.5rem 1.25rem;
     }
     .container {
-      max-width: 900px;
+      max-width: 1100px;
       margin: 0 auto;
     }
-    header {
-      text-align: center;
+    .topic-section {
       margin-bottom: 3rem;
-      padding-bottom: 1.5rem;
-      border-bottom: 1px solid var(--border);
     }
-    header h1 {
-      font-size: 2.25rem;
+    .section-heading {
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
       font-weight: 700;
-      margin-bottom: 0.5rem;
       letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
     }
-    header p {
+    .section-intro {
       color: var(--muted);
-      font-size: 1.1rem;
-      max-width: 680px;
-      margin: 0.5rem auto 0;
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
     }
-    .bookshelf {
+    .topic-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+      gap: 1.75rem;
     }
-    .book-card {
+    .item-card {
       background: var(--card-bg);
       border: 1px solid var(--border);
       border-radius: 10px;
-      overflow: hidden;
+      padding: 1.25rem;
       display: flex;
-      flex-direction: column;
+      align-items: flex-start;
+      gap: 1.25rem;
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
     }
-    .book-cover {
-      width: 100%;
-      aspect-ratio: 3 / 4;
-      background-color: #eef2ff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+    .item-thumb {
+      flex: 0 0 30%;
+      min-width: 120px;
+      max-width: 190px;
+      border-radius: 6px;
       overflow: hidden;
-      border-bottom: 1px solid var(--border);
+      border: 1px solid var(--border);
+      background-color: #eef2ff;
     }
-    .book-cover img {
+    .item-thumb img {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
+      height: auto;
+      display: block;
     }
-    .book-info {
-      padding: 1.5rem;
+    .item-body {
+      flex: 1;
       display: flex;
       flex-direction: column;
-      flex-grow: 1;
     }
-    .volume-tag {
-      font-size: 0.75rem;
+    .item-title {
+      font-size: 1.2rem;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--accent);
-      margin-bottom: 0.25rem;
+      margin-bottom: 0.5rem;
     }
-    .book-title {
-      font-size: 1.25rem;
-      font-weight: 700;
-      margin-bottom: 0.75rem;
-    }
-    .book-desc {
+    .item-desc {
       color: var(--muted);
       font-size: 0.95rem;
-      margin-bottom: 1.5rem;
-      flex-grow: 1;
+      margin-bottom: 1.25rem;
     }
     .btn {
       display: inline-block;
-      text-align: center;
+      align-self: flex-start;
       background-color: var(--accent);
       color: #ffffff;
       text-decoration: none;
       font-weight: 600;
-      padding: 0.75rem 1.25rem;
+      font-size: 0.92rem;
+      padding: 0.6rem 1.1rem;
       border-radius: 6px;
       transition: background-color 0.15s ease;
     }
     .btn:hover {
       background-color: var(--accent-hover);
     }
+    @media (max-width: 520px) {
+      .item-card {
+        flex-direction: column;
+      }
+      .item-thumb {
+        width: 52%;
+        max-width: 180px;
+        margin: 0 auto;
+      }
+      .btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
     footer {
       text-align: center;
-      margin-top: 4rem;
-      padding-top: 1.5rem;
+      margin-top: 3.5rem;
+      padding-top: 1.25rem;
       border-top: 1px solid var(--border);
       color: var(--muted);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <header>
-      <h1>Joseph Hardy — Music Theory &amp; Pedagogy</h1>
-      <p>Systematic reference manuals exploring melodic sequences, scales, modes, harmony, chord-scales, and ear training for vocalists and instrumentalists.</p>
-    </header>
+    <main>
+      <section class="topic-section" aria-labelledby="melodic-sequences-heading">
+        <h1 id="melodic-sequences-heading" class="section-heading">Melodic Sequences Series</h1>
+        <p class="section-intro">Systematic reference manuals on melodic sequences, scales, modes, and harmony.</p>
 
-    <main class="bookshelf">
-      <!-- VOLUME 1 -->
-      <article class="book-card">
-        <div class="book-cover">
-          <img src="melodic-sequences-major-scale/images/ms1frontcover.png" alt="Melodic Sequences (Volume 1): The Major Scale Cover" />
+        <div class="topic-grid">
+          <article class="item-card">
+            <div class="item-thumb">
+              <img src="melodic-sequences-major-scale/images/ms1frontcover.png" alt="Melodic Sequences (Volume 1): The Major Scale Cover" />
+            </div>
+            <div class="item-body">
+              <h2 class="item-title">Volume 1: The Major Scale</h2>
+              <p class="item-desc">
+                Two-, three-, and four-note tonal melodic sequences and chromatic chord-tone approaches in the major scale, complete with scale degrees, solf&egrave;ge, and interactive audio previews.
+              </p>
+              <a href="melodic-sequences-major-scale/" class="btn">Open Volume 1</a>
+            </div>
+          </article>
         </div>
-        <div class="book-info">
-          <span class="volume-tag">Melodic Sequences Series</span>
-          <h2 class="book-title">Volume 1: The Major Scale</h2>
-          <p class="book-desc">
-            A systematic compilation of two-, three-, and four-note tonal melodic sequences and chromatic chord-tone approaches in the major scale, complete with scale degrees and solfège.
-          </p>
-          <a href="melodic-sequences-major-scale/" class="btn">View Melodic Sequences Series</a>
-        </div>
-      </article>
+      </section>
     </main>
 
     <footer>
